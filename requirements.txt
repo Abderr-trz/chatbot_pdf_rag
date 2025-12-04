@@ -1,0 +1,15 @@
+langchain
+langchain-community
+langchain-ollama
+langchain-text-splitters
+langchain-core
+chromadb
+streamlit
+pypdf
+sentence-transformers
+numpy
+python-docx
+rank-bm25
+plotly
+pandas
+python-dotenv

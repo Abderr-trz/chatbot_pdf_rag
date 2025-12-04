@@ -1,0 +1,122 @@
+{
+  "cache": {
+    "ccf6fa169f0cfad9bc74796f5b6146e7": {
+      "question": "give me the Executive Summary",
+      "response": {
+        "answer": "Selon l'Extrait 1 du document \"project report chatbot.pdf\" (Page 2), voici la Synthèse Exécutive :\n\n**Executive Summary**\n\nLe présent rapport présente le projet d'intelligence artificielle pour un chatbot académique. Le système est conçu pour fournir une assistance à la recherche et à l'enseignement supérieur en proposant des fonctionnalités telles que la correction grammaticale, la reformulation académique et la génération de documents.\n\n**Objectifs**\n\n* Fournir un outil d'aide à la recherche et à l'enseignement supérieur\n* Améliorer la qualité de la recherche et de l'enseignement\n* Réduire les temps de travail pour les chercheurs et les enseignants\n\n**Fonctionnalités clés**\n\n* Correction grammaticale du texte\n* Reformulation académique des textes\n* Génération de documents (PDF, TXT, DOCX)\n* Support multi-format\n* Automaticité de l'extraction de texte\n* Réal-time progress updates",
+        "sources": [
+          {
+            "content": "CONTENTS 2\nContents\n1 Executive Summary 4\n2 System Overview 4\n2.1 Project Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4\n2.2 Key Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4\n3 System Architecture 4\n3.1 High-Level Architecture . . . . . ....",
+            "metadata": {
+              "page": 2,
+              "chunk": 0,
+              "source": "project report chatbot.pdf",
+              "total_chunks_in_page": 4,
+              "total_pages": 17
+            },
+            "similarity_score": 0.7784886305853388
+          },
+          {
+            "content": "6.RAG Integration: Document-based knowledge retrieval for enhanced QA\n3 System Architecture\n3.1 High-Level Architecture\nThe system follows a three-tier architecture:\n1.Presentation Layer: React-based frontend with responsive UI\nFrench Academic AI Chatbot - Technical Report",
+            "metadata": {
+              "page": 4,
+              "source": "project report chatbot.pdf",
+              "chunk": 2,
+              "total_chunks_in_page": 3,
+              "total_pages": 17
+            },
+            "similarity_score": 0.7374516346224228
+          },
+          {
+            "content": "15.1 Technologies & Libraries . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16\n15.2 ML Models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17\nA Project Structure 17\nB Environment Variables 17\nFrench Academic AI Chatbot - Technical Report",
+            "metadata": {
+              "source": "project report chatbot.pdf",
+              "chunk": 1,
+              "page": 3,
+              "total_pages": 17,
+              "total_chunks_in_page": 2
+            },
+            "similarity_score": 0.5436283484632364
+          },
+          {
+            "content": "6 DATA FLOW & WORKFLOWS 9\nDocument UploadPDF/TXT/DOCX\nText ExtractionLangChain\nGrammar CorrectionLanguageTool\nAcademic ReformulationT5 Model\nDocument GenerationPDF/TXT/DOCX\nDownloadImproved Document\nFigure 3: Document Processing Pipeline\nFeatures:\n•Multi-format support (PDF, TXT, DOCX)\n•Automatic te...",
+            "metadata": {
+              "source": "project report chatbot.pdf",
+              "total_chunks_in_page": 1,
+              "total_pages": 17,
+              "chunk": 0,
+              "page": 9
+            },
+            "similarity_score": 0.43803794694192955
+          }
+        ],
+        "confidence": 0.624401640153232,
+        "num_sources": 4,
+        "from_cache": false
+      },
+      "context_hash": "bd7c8041",
+      "timestamp": "2025-12-04T19:00:31.483876"
+    },
+    "a743c2eacdd77339b495a978fe9aa540": {
+      "question": "donne moi executive summary for this project",
+      "response": {
+        "answer": "Basé sur les extrait fournis, voici un résumé exécutif du projet :\n\n**Titre :** French Academic AI Chatbot\n\n**Objectif :** Développer une plateforme de chatbot basée sur l'apprentissage automatique (ML) pour améliorer la communication avec les étudiants et les chercheurs en France.\n\n**Contexte :** Le projet vise à créer une solution numérique pour soutenir les enseignements et la recherche dans les universités françaises. La plateforme de chatbot sera conçue pour fournir des informations, répondre aux questions et offrir des ressources éducatives en temps réel.\n\n**Caractéristiques clés :**\n\n* **Technologie :** Utilisation d'apprentissage automatique (ML) et deep learning pour développer la capacité du chatbot à comprendre et répondre aux questions.\n* **Architecture :** La plateforme sera construite en utilisant une structure de projet modulaire, avec des environnements variables et des variables d'environnement pour gérer les paramètres de développement et de production.\n* **Docker Support :** Le projet inclut la prise en charge de Docker pour faciliter le déploiement et la gestion de l'application dans un environnement de production.\n\n**Objectifs clés :**\n\n1. Améliorer la communication entre les étudiants, les chercheurs et les universités françaises.\n2. Fournir des ressources éducatives en temps réel pour soutenir les enseignements et la recherche.\n3. Développer une plateforme scalable et fiable pour gérer un grand nombre d'utilisateurs.\n\n**Source :** Le résumé est basé sur le document de projet \"French Academic AI Chatbot - Technical Report\" (Pages 1-2).\n\nNote : Cette réponse est basée uniquement sur les informations fournies dans les extrait du document et peut ne pas être exhaustive ou complète.",
+        "sources": [
+          {
+            "content": "15.1 Technologies & Libraries . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16\n15.2 ML Models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17\nA Project Structure 17\nB Environment Variables 17\nFrench Academic AI Chatbot - Technical Report",
+            "metadata": {
+              "page": 3,
+              "source": "project report chatbot.pdf",
+              "total_chunks_in_page": 2,
+              "total_pages": 17,
+              "chunk": 1
+            },
+            "similarity_score": 0.8448753454159597
+          },
+          {
+            "content": "French Academic AI Chatbot\nTechnical Architecture & Implementation Report\nDeep Learning Project - M2-S3\nDecember 4, 2025",
+            "metadata": {
+              "page": 1,
+              "chunk": 0,
+              "source": "project report chatbot.pdf",
+              "total_pages": 17,
+              "total_chunks_in_page": 1
+            },
+            "similarity_score": 0.6938864884051352
+          },
+          {
+            "content": "French Academic AI Chatbot\nTechnical Architecture & Implementation Report\nDeep Learning Project - M2-S3\nDecember 4, 2025",
+            "metadata": {
+              "total_pages": 17,
+              "chunk": 0,
+              "source": "project report chatbot.pdf",
+              "total_chunks_in_page": 1,
+              "page": 1
+            },
+            "similarity_score": 0.6938864884051352
+          },
+          {
+            "content": "10.1 Development Setup . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13\n10.2 Docker Support . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14\n10.3 Production Considerations . . . . . . . . . . . . . . . . . . . . . . . . . . . 14\nFrench Academic AI Chatbot - Techni...",
+            "metadata": {
+              "total_pages": 17,
+              "source": "project report chatbot.pdf",
+              "total_chunks_in_page": 4,
+              "chunk": 3,
+              "page": 2
+            },
+            "similarity_score": 0.5297821637497915
+          }
+        ],
+        "confidence": 0.6906076214940053,
+        "num_sources": 4,
+        "from_cache": false
+      },
+      "context_hash": "0",
+      "timestamp": "2025-12-04T19:11:38.545563"
+    }
+  },
+  "stats": {
+    "hits": 0,
+    "misses": 2
+  }
+}

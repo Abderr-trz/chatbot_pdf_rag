@@ -1,0 +1,31 @@
+{
+  "queries": [
+    {
+      "timestamp": "2025-12-04T19:00:31.486873",
+      "question": "give me the Executive Summary",
+      "response_time": 130.63092279434204,
+      "confidence": 0.624401640153232,
+      "num_sources": 4,
+      "from_cache": false,
+      "metadata": {}
+    },
+    {
+      "timestamp": "2025-12-04T19:11:38.547517",
+      "question": "donne moi executive summary for this project",
+      "response_time": 96.31582522392273,
+      "confidence": 0.6906076214940053,
+      "num_sources": 4,
+      "from_cache": false,
+      "metadata": {}
+    }
+  ],
+  "metrics": {
+    "total_queries": 2,
+    "avg_response_time": 113.47337400913239,
+    "avg_confidence": 0.6575046308236187,
+    "avg_sources_used": 4.0,
+    "total_cache_hits": 0,
+    "total_cache_misses": 2
+  },
+  "generated_at": "2025-12-04T19:11:38.547517"
+}
